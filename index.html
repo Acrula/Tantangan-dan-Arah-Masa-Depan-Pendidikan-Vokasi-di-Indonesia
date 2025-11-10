@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tantangan dan Arah Masa Depan Pendidikan Vokasi di Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>Tantangan dan Arah Masa Depan Pendidikan Vokasi di Indonesia</h1>
+        <nav>
+            <button class="nav-btn active" onclick="window.location.href='index.html'">Beranda</button>
+            <button class="nav-btn" onclick="window.location.href='pengantar.html'">Pengantar</button>
+            <button class="nav-btn" onclick="window.location.href='tantangan.html'">Tantangan</button>
+            <button class="nav-btn" onclick="window.location.href='arah-masa-depan.html'">Arah Masa Depan</button>
+            <button class="nav-btn" onclick="window.location.href='kuis.html'">Evaluasi</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h2>Selamat Datang di Media Pembelajaran Digital</h2>
+                <p>Jelajahi tantangan dan arah masa depan pendidikan vokasi di Indonesia melalui pengalaman pembelajaran interaktif yang menarik. Pendidikan vokasi memainkan peran krusial dalam mempersiapkan tenaga kerja yang kompeten untuk menghadapi revolusi industri 4.0 dan tantangan global lainnya. Melalui media pembelajaran ini, Anda akan mendapatkan wawasan mendalam tentang evolusi pendidikan vokasi, hambatan yang dihadapi, serta strategi inovatif untuk masa depan yang lebih cerah.</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">5</div>
+                        <div class="stat-label">Modul Pembelajaran</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">10</div>
+                        <div class="stat-label">Pertanyaan Kuis</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">Potensi Belajar</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-elements">
+                    <div class="floating-element" style="animation-delay: 0s"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="floating-element" style="animation-delay: 1s"><i class="fas fa-briefcase"></i></div>
+                    <div class="floating-element" style="animation-delay: 2s"><i class="fas fa-rocket"></i></div>
+                    <div class="floating-element" style="animation-delay: 3s"><i class="fas fa-robot"></i></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-section">
+            <h2>Jelajahi Materi Pembelajaran</h2>
+            <div class="menu-grid">
+                <div class="menu-card" onclick="showNextPage('pengantar.html')">
+                    <div class="menu-card-icon"><i class="fas fa-home"></i></div>
+                    <h3>Pengantar</h3>
+                    <p>Pengenalan komprehensif tentang pendidikan vokasi, sejarah, tujuan, dan peran pentingnya di era digital.</p>
+                    <div class="menu-card-features">
+                        <span><i class="fas fa-book"></i> Teori Dasar</span>
+                        <span><i class="fas fa-chart-bar"></i> Data & Statistik</span>
+                        <span><i class="fas fa-bullseye"></i> Tujuan Pembelajaran</span>
+                    </div>
+                    <button class="next-btn-card">Mulai →</button>
+                </div>
+
+                <div class="menu-card" onclick="showNextPage('tantangan.html')">
+                    <div class="menu-card-icon"><i class="fas fa-exclamation-triangle"></i></div>
+                    <h3>Tantangan</h3>
+                    <p>Eksplorasi mendalam tentang berbagai tantangan yang dihadapi pendidikan vokasi di Indonesia saat ini.</p>
+                    <div class="menu-card-features">
+                        <span><i class="fas fa-search"></i> Analisis Masalah</span>
+                        <span><i class="fas fa-chart-line"></i> Dampak Sosial</span>
+                        <span><i class="fas fa-lightbulb"></i> Identifikasi Issues</span>
+                    </div>
+                    <button class="next-btn-card">Mulai →</button>
+                </div>
+
+                <div class="menu-card" onclick="showNextPage('arah-masa-depan.html')">
+                    <div class="menu-card-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>Arah Masa Depan</h3>
+                    <p>Visi dan strategi pengembangan pendidikan vokasi untuk menghadapi tantangan global di era industri 4.0.</p>
+                    <div class="menu-card-features">
+                        <span><i class="fas fa-eye"></i> Visi 2045</span>
+                        <span><i class="fas fa-calendar-alt"></i> Roadmap 2025-2030</span>
+                        <span><i class="fas fa-handshake"></i> Kolaborasi Strategis</span>
+                    </div>
+                    <button class="next-btn-card">Mulai →</button>
+                </div>
+
+                <div class="menu-card" onclick="showNextPage('kuis.html')">
+                    <div class="menu-card-icon"><i class="fas fa-pencil-alt"></i></div>
+                    <h3>Evaluasi</h3>
+                    <p>Uji pemahaman Anda melalui kuis interaktif dengan 10 pertanyaan menarik tentang pendidikan vokasi dengan penjelasan mendalam.</p>
+                    <div class="menu-card-features">
+                        <span><i class="fas fa-question-circle"></i> 10 Pertanyaan</span>
+                        <span><i class="fas fa-trophy"></i> Skor Instan</span>
+                        <span><i class="fas fa-redo"></i> Bisa Diulang</span>
+                    </div>
+                    <button class="next-btn-card">Mulai →</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <div class="about-content">
+                <h2>Tentang Media Pembelajaran Ini</h2>
+                <p>Media pembelajaran digital ini dibuat sebagai bagian dari tugas UTS untuk menjelaskan konsep inti pendidikan vokasi di era digital. Dengan desain yang interaktif dan konten yang komprehensif, diharapkan dapat memberikan pemahaman yang mendalam tentang tantangan dan peluang pendidikan vokasi di Indonesia.</p>
+
+                <div class="learning-objectives">
+                    <h3>Tujuan Pembelajaran</h3>
+                    <ul>
+                        <li>Memahami konsep dasar pendidikan vokasi</li>
+                        <li>Mengidentifikasi tantangan utama pendidikan vokasi</li>
+                        <li>Mengetahui arah pengembangan pendidikan vokasi masa depan</li>
+                        <li>Mengembangkan kesadaran tentang pentingnya pendidikan vokasi</li>
+                        <li>Mendorong partisipasi aktif dalam transformasi pendidikan vokasi</li>
+                        <li>Menganalisis data dan tren pendidikan vokasi global</li>
+                        <li>Mengembangkan pemikiran kritis tentang isu-isu pendidikan vokasi</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="references-section">
+                <h3>Sumber Referensi Utama</h3>
+                <div class="references-list">
+                    <div class="reference-item">
+                        <strong>Kementerian Pendidikan dan Kebudayaan RI</strong><br>
+                        <a href="https://www.kemdikbud.go.id/" target="_blank">https://www.kemdikbud.go.id/</a><br>
+                        <em>Sumber utama data dan kebijakan pendidikan vokasi Indonesia</em>
+                    </div>
+                    <div class="reference-item">
+                        <strong>UNESCO Institute for Statistics</strong><br>
+                        <a href="https://uis.unesco.org/" target="_blank">https://uis.unesco.org/</a><br>
+                        <em>Data global pendidikan vokasi dan perbandingan internasional</em>
+                    </div>
+                    <div class="reference-item">
+                        <strong>World Bank - Indonesia Skills Report</strong><br>
+                        <a href="https://www.worldbank.org/en/country/indonesia/publication/indonesia-skills-report" target="_blank">https://www.worldbank.org/en/country/indonesia/publication/indonesia-skills-report</a><br>
+                        <em>Laporan mendalam tentang kesenjangan keterampilan di Indonesia</em>
+                    </div>
+                    <div class="reference-item">
+                        <strong>World Economic Forum - Future of Jobs</strong><br>
+                        <a href="https://www.weforum.org/reports/the-future-of-jobs-report-2021" target="_blank">https://www.weforum.org/reports/the-future-of-jobs-report-2021</a><br>
+                        <em>Laporan tren pekerjaan dan keterampilan masa depan</em>
+                    </div>
+                    <div class="reference-item">
+                        <strong>Badan Pusat Statistik (BPS)</strong><br>
+                        <a href="https://www.bps.go.id/" target="_blank">https://www.bps.go.id/</a><br>
+                        <em>Data demografi dan statistik pendidikan nasional</em>
+                    </div>
+                    <div class="reference-item">
+                        <strong>International Labour Organization (ILO)</strong><br>
+                        <a href="https://www.ilo.org/" target="_blank">https://www.ilo.org/</a><br>
+                        <em>Standar internasional ketenagakerjaan dan pendidikan vokasi</em>
+                    </div>
+                    <div class="reference-item">
+                        <strong>Asian Development Bank (ADB)</strong><br>
+                        <a href="https://www.adb.org/" target="_blank">https://www.adb.org/</a><br>
+                        <em>Laporan pembangunan Asia dan pendidikan vokasi regional</em>
+                    </div>
+                    <div class="reference-item">
+                        <strong>McKinsey Global Institute</strong><br>
+                        <a href="https://www.mckinsey.com/" target="_blank">https://www.mckinsey.com/</a><br>
+                        <em>Riset tentang dampak teknologi terhadap pekerjaan</em>
+                    </div>
+                    <div class="reference-item">
+                        <strong>Direktorat Jenderal Pendidikan Vokasi</strong><br>
+                        <a href="https://vokasi.kemdikbud.go.id/" target="_blank">https://vokasi.kemdikbud.go.id/</a><br>
+                        <em>Informasi terkini program pendidikan vokasi</em>
+                    </div>
+                    <div class="reference-item">
+                        <strong>Kementerian Ketenagakerjaan RI</strong><br>
+                        <a href="https://www.kemnaker.go.id/" target="_blank">https://www.kemnaker.go.id/</a><br>
+                        <em>Program dan kebijakan pengembangan ketenagakerjaan Indonesia</em>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; UTS Pendidikan Vokasi. Dibuat Oleh Achmad Amirul Ahad.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

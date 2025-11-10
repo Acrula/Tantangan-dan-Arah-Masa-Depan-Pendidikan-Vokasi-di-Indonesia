@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis - Pendidikan Vokasi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>Tantangan dan Arah Masa Depan Pendidikan Vokasi di Indonesia</h1>
+        <nav>
+            <button class="nav-btn" onclick="window.location.href='index.html'">Beranda</button>
+            <button class="nav-btn" onclick="window.location.href='pengantar.html'">Pengantar</button>
+            <button class="nav-btn" onclick="window.location.href='tantangan.html'">Tantangan</button>
+            <button class="nav-btn" onclick="window.location.href='arah-masa-depan.html'">Arah Masa Depan</button>
+            <button class="nav-btn active" onclick="window.location.href='kuis.html'">Evaluasi</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="content-section">
+            <h2>Evaluasi Pemahaman - Kuis Interaktif</h2>
+
+            <div class="quiz-intro">
+                <p>Jawab pertanyaan berikut untuk menguji pemahaman Anda tentang tantangan dan arah masa depan pendidikan vokasi di Indonesia. Setiap pertanyaan memiliki 4 pilihan jawaban. Pilih jawaban yang paling tepat! Setelah menjawab, Anda akan melihat penjelasan untuk memahami konsep lebih dalam.</p>
+                <div class="quiz-info">
+                    <span class="info-item">📊 18 Pertanyaan</span>
+                    <span class="info-item">⏱️ Waktu Bebas</span>
+                    <span class="info-item">🏆 Skor Maksimal: 100</span>
+                    <span class="info-item">🎯 Tingkat Kesulitan: Bervariasi (Mudah-Menengah-Sulit)</span>
+                </div>
+            </div>
+
+            <div id="quiz-container">
+                <div id="question-counter">Pertanyaan 1 dari 10</div>
+                <div id="question"></div>
+                <div id="options"></div>
+                <div id="progress-bar">
+                    <div id="progress-fill"></div>
+                </div>
+                <div class="quiz-buttons">
+                    <button id="prev-btn" disabled>Pertanyaan Sebelumnya</button>
+                    <button id="next-btn">Pertanyaan Selanjutnya</button>
+                </div>
+            </div>
+
+            <div id="result" class="hidden">
+                <h3>Hasil Kuis Anda</h3>
+                <div id="score-display"></div>
+                <div id="feedback"></div>
+                <div id="recommendations"></div>
+                <button id="restart-btn">Coba Lagi</button>
+                <button onclick="window.location.href='index.html'" class="home-btn">Kembali ke Beranda</button>
+            </div>
+
+            <div class="quiz-tips">
+                <h3>Tips Mengerjakan Kuis</h3>
+                <ul>
+                    <li>Bacalah setiap pertanyaan dengan teliti</li>
+                    <li>Ingat kembali materi dari halaman Pengantar, Tantangan, dan Arah Masa Depan</li>
+                    <li>Jangan terburu-buru dalam menjawab</li>
+                    <li>Jika ragu, pilih jawaban yang paling masuk akal</li>
+                    <li>Skor akan ditampilkan di akhir kuis</li>
+                </ul>
+            </div>
+
+            <div class="references-section">
+                <h3>Sumber Referensi</h3>
+                <div class="references-list">
+                    <div class="reference-item">
+                        <strong>Kementerian Pendidikan dan Kebudayaan RI</strong><br>
+                        <a href="https://www.kemdikbud.go.id/" target="_blank">https://www.kemdikbud.go.id/</a><br>
+                        <em>Data resmi dan kebijakan pendidikan vokasi Indonesia</em>
+                    </div>
+                    <div class="reference-item">
+                        <strong>World Bank Education Statistics</strong><br>
+                        <a href="https://databank.worldbank.org/source/education-statistics" target="_blank">https://databank.worldbank.org/source/education-statistics</a><br>
+                        <em>Statistik pendidikan global dan analisis pembangunan</em>
+                    </div>
+                    <div class="reference-item">
+                        <strong>UNESCO Institute for Statistics</strong><br>
+                        <a href="https://uis.unesco.org/" target="_blank">https://uis.unesco.org/</a><br>
+                        <em>Data pendidikan vokasi internasional</em>
+                    </div>
+                    <div class="reference-item">
+                        <strong>Badan Pusat Statistik (BPS)</strong><br>
+                        <a href="https://www.bps.go.id/" target="_blank">https://www.bps.go.id/</a><br>
+                        <em>Data ketenagakerjaan dan statistik Indonesia</em>
+                    </div>
+                    <div class="reference-item">
+                        <strong>Direktorat Jenderal Pendidikan Vokasi</strong><br>
+                        <a href="https://vokasi.kemdikbud.go.id/" target="_blank">https://vokasi.kemdikbud.go.id/</a><br>
+                        <em>Informasi terkini program pendidikan vokasi</em>
+                    </div>
+                    <div class="reference-item">
+                        <strong>World Economic Forum - Future of Jobs</strong><br>
+                        <a href="https://www.weforum.org/reports/the-future-of-jobs-report-2021" target="_blank">https://www.weforum.org/reports/the-future-of-jobs-report-2021</a><br>
+                        <em>Laporan tren pekerjaan dan keterampilan masa depan</em>
+                    </div>
+                    <div class="reference-item">
+                        <strong>Kementerian Ketenagakerjaan RI</strong><br>
+                        <a href="https://www.kemnaker.go.id/" target="_blank">https://www.kemnaker.go.id/</a><br>
+                        <em>Program dan kebijakan pengembangan ketenagakerjaan Indonesia</em>
+                    </div>
+                    <div class="reference-item">
+                        <strong>Asian Development Bank (ADB)</strong><br>
+                        <a href="https://www.adb.org/themes/education/skills-development" target="_blank">https://www.adb.org/themes/education/skills-development</a><br>
+                        <em>Program pengembangan keterampilan di Asia Pasifik</em>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; UTS Pendidikan Vokasi. Dibuat Oleh Achmad Amirul Ahad.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
